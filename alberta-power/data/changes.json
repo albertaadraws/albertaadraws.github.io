@@ -1198,6 +1198,126 @@
    "fuel": "gas",
    "old": 1.893,
    "new": 1.823
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "8760-e-1y",
+   "retailer": "8760",
+   "plan": "1-year fixed",
+   "fuel": "electricity",
+   "old": 6.98,
+   "new": 7.58,
+   "old_admin": 15.59,
+   "new_admin": 15.59
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "8760-e-2y",
+   "retailer": "8760",
+   "plan": "2-year fixed",
+   "fuel": "electricity",
+   "old": 7.38,
+   "new": 8.28,
+   "old_admin": 15.59,
+   "new_admin": 15.59
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "8760-e-3y",
+   "retailer": "8760",
+   "plan": "3-year fixed",
+   "fuel": "electricity",
+   "old": 8.48,
+   "new": 9.48,
+   "old_admin": 15.59,
+   "new_admin": 15.59
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "8760-e-5y",
+   "retailer": "8760",
+   "plan": "5-year fixed",
+   "fuel": "electricity",
+   "old": 9.68,
+   "new": 10.88,
+   "old_admin": 15.59,
+   "new_admin": 15.59
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "8760-g-1y",
+   "retailer": "8760",
+   "plan": "1-year fixed",
+   "fuel": "gas",
+   "old": 3.18,
+   "new": 3.28,
+   "old_admin": 15.59,
+   "new_admin": 15.59
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "8760-g-2y",
+   "retailer": "8760",
+   "plan": "2-year fixed",
+   "fuel": "gas",
+   "old": 3.38,
+   "new": 3.48,
+   "old_admin": 15.59,
+   "new_admin": 15.59
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "8760-g-3y",
+   "retailer": "8760",
+   "plan": "3-year fixed",
+   "fuel": "gas",
+   "old": 3.68,
+   "new": 3.78,
+   "old_admin": 15.59,
+   "new_admin": 15.59
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "8760-g-5y",
+   "retailer": "8760",
+   "plan": "5-year fixed",
+   "fuel": "gas",
+   "old": 3.88,
+   "new": 3.98,
+   "old_admin": 15.59,
+   "new_admin": 15.59
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "de-g-2y",
+   "retailer": "Direct Energy",
+   "plan": "2-year fixed",
+   "fuel": "gas",
+   "old": 3.89,
+   "new": 3.99,
+   "old_admin": 12.5,
+   "new_admin": 12.5
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "rate",
+   "id": "de-g-3y",
+   "retailer": "Direct Energy",
+   "plan": "3-year fixed",
+   "fuel": "gas",
+   "old": 3.89,
+   "new": 3.99,
+   "old_admin": 12.5,
+   "new_admin": 12.5
   }
  ]
 }

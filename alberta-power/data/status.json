@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-30T22:21:15-06:00",
+ "checked_at": "2026-12-02T06:05:06-06:00",
  "sources": [
   {
    "key": "aus",
@@ -54,15 +54,17 @@
    "key": "atco",
    "retailer": "ATCO Energy",
    "url": "https://www.atcoenergy.com/home-energy/fixed-rate-plan",
-   "ok": true,
-   "plans": 10
+   "ok": false,
+   "error": "could not find ATCO admin",
+   "kept": 10
   },
   {
    "key": "atco-float",
    "retailer": "ATCO Energy",
    "url": "https://www.atcoenergy.com/home-energy/floating-rate-plan",
-   "ok": true,
-   "plans": 2
+   "ok": false,
+   "error": "could not find ATCO floating electricity",
+   "kept": 2
   },
   {
    "key": "encor",
@@ -277,8 +279,9 @@
    "key": "solar-headwaters-utility",
    "retailer": "Headwaters Utility solar",
    "url": "https://www.headwaters.net/mysecure/rates/signup/index.html",
-   "ok": true,
-   "plans": 3
+   "ok": false,
+   "error": "no residential solar block",
+   "kept": 3
   },
   {
    "key": "solar-legacy-energy",
