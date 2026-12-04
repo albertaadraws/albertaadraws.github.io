@@ -1318,6 +1318,38 @@
    "new": 3.99,
    "old_admin": 12.5,
    "new_admin": 12.5
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "rate",
+   "id": "encor-g-float",
+   "retailer": "Encor by EPCOR",
+   "plan": "2-year floating",
+   "fuel": "gas",
+   "old": 2.83,
+   "new": 3.41,
+   "old_admin": 9.73,
+   "new_admin": 9.73
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "default",
+   "id": "rolr_edmonton",
+   "retailer": "EPCOR Energy Alberta",
+   "plan": "Rate of Last Resort (default)",
+   "fuel": "electricity",
+   "old": 12.01,
+   "new": 10.81
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "default",
+   "id": "rolr_calgary",
+   "retailer": "ENMAX Energy",
+   "plan": "Rate of Last Resort (default)",
+   "fuel": "electricity",
+   "old": 12.06,
+   "new": 10.85
   }
  ]
 }
