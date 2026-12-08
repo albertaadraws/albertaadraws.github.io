@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-06T15:34:52-06:00",
+ "checked_at": "2026-12-07T21:17:10-06:00",
  "sources": [
   {
    "key": "aus",
@@ -62,9 +62,8 @@
    "key": "atco-float",
    "retailer": "ATCO Energy",
    "url": "https://www.atcoenergy.com/home-energy/floating-rate-plan",
-   "ok": false,
-   "error": "could not find ATCO floating electricity",
-   "kept": 2
+   "ok": true,
+   "plans": 2
   },
   {
    "key": "encor",
@@ -203,7 +202,7 @@
    "retailer": "Brighter Futures Energy solar",
    "url": "https://www.brighterfutureenergy.com/mysecure/rates/signup/index.html",
    "ok": true,
-   "plans": 3
+   "plans": 2
   },
   {
    "key": "solar-camrose-energy",
@@ -231,7 +230,7 @@
    "retailer": "Firefly Utilities solar",
    "url": "https://www.fireflyutilities.net/mysecure/rates/signup/index.html",
    "ok": true,
-   "plans": 3
+   "plans": 2
   },
   {
    "key": "solar-foothills-energy-co-op",
