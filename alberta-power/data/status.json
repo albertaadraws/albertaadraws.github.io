@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T18:27:00-06:00",
+ "checked_at": "2026-12-09T22:49:37-06:00",
  "sources": [
   {
    "key": "aus",
@@ -83,7 +83,9 @@
    "key": "default-uca",
    "retailer": "Utilities Consumer Advocate: default rates",
    "url": "https://ucahelps.alberta.ca/utility-choices/current-rates-and-pricing/default-rates/",
-   "ok": true
+   "ok": false,
+   "error": "Remote end closed connection without response",
+   "kept": true
   },
   {
    "key": "default-epcor",
@@ -520,13 +522,17 @@
    "key": "prog-uca",
    "retailer": "UCA renewable energy grants",
    "url": "https://ucahelps.alberta.ca/residential/renewable-energy/renewable-energy-grants-and-programs/",
-   "ok": true
+   "ok": false,
+   "error": "Remote end closed connection without response",
+   "kept": true
   },
   {
    "key": "prog-uca-provincial",
    "retailer": "UCA: no Alberta provincial solar program",
    "url": "https://ucahelps.alberta.ca/residential/renewable-energy/renewable-energy-faqs/",
-   "ok": true
+   "ok": false,
+   "error": "Remote end closed connection without response",
+   "kept": true
   },
   {
    "key": "nrcan-pv",
@@ -538,7 +544,9 @@
    "key": "solar-installed-cost",
    "retailer": "UCA residential solar installed cost",
    "url": "https://ucahelps.alberta.ca/residential/renewable-energy/renewable-energy-faqs/",
-   "ok": true
+   "ok": false,
+   "error": "Remote end closed connection without response",
+   "kept": true
   }
  ],
  "not_published": [
