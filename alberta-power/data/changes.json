@@ -1482,6 +1482,18 @@
    "new": 1.64,
    "old_admin": 10.95,
    "new_admin": 10.95
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "rate",
+   "id": "enmax-e-fix",
+   "retailer": "ENMAX (Easymax)",
+   "plan": "2-year fixed",
+   "fuel": "electricity",
+   "old": 7.69,
+   "new": 7.99,
+   "old_admin": 10.95,
+   "new_admin": 10.95
   }
  ]
 }
