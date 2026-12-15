@@ -1494,6 +1494,114 @@
    "new": 7.99,
    "old_admin": 10.95,
    "new_admin": 10.95
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "rate",
+   "id": "aus-e-var",
+   "retailer": "Alberta Utility Source",
+   "plan": "Variable (floating)",
+   "fuel": "electricity",
+   "old": 4.8,
+   "new": 4.72,
+   "old_admin": 8.85,
+   "new_admin": 8.85
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "rate",
+   "id": "aus-g-var-0.30",
+   "retailer": "Alberta Utility Source",
+   "plan": "Variable (discount)",
+   "fuel": "gas",
+   "old": 3.03,
+   "new": 3.07,
+   "old_admin": 8.85,
+   "new_admin": 8.85
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "rate",
+   "id": "aus-g-var-0.53",
+   "retailer": "Alberta Utility Source",
+   "plan": "Variable (standard)",
+   "fuel": "gas",
+   "old": 3.26,
+   "new": 3.3,
+   "old_admin": 8.85,
+   "new_admin": 8.85
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "rate",
+   "id": "spot-e-var",
+   "retailer": "SPOTpower",
+   "plan": "Variable (floating)",
+   "fuel": "electricity",
+   "old": 4.81,
+   "new": 4.73,
+   "old_admin": 8.85,
+   "new_admin": 8.85
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "rate",
+   "id": "spot-g-var-0.40",
+   "retailer": "SPOTpower",
+   "plan": "Variable (discount)",
+   "fuel": "gas",
+   "old": 3.13,
+   "new": 3.17,
+   "old_admin": 8.85,
+   "new_admin": 8.85
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "rate",
+   "id": "spot-g-var-0.60",
+   "retailer": "SPOTpower",
+   "plan": "Variable (standard)",
+   "fuel": "gas",
+   "old": 3.33,
+   "new": 3.37,
+   "old_admin": 8.85,
+   "new_admin": 8.85
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "rate",
+   "id": "park-e-var",
+   "retailer": "Park Power",
+   "plan": "Variable (floating)",
+   "fuel": "electricity",
+   "old": 5.04,
+   "new": 4.96,
+   "old_admin": 8.85,
+   "new_admin": 8.85
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "rate",
+   "id": "park-g-var-0.45",
+   "retailer": "Park Power",
+   "plan": "Variable (discount)",
+   "fuel": "gas",
+   "old": 3.18,
+   "new": 3.22,
+   "old_admin": 7.85,
+   "new_admin": 7.85
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "rate",
+   "id": "park-g-var-0.75",
+   "retailer": "Park Power",
+   "plan": "Variable (standard)",
+   "fuel": "gas",
+   "old": 3.48,
+   "new": 3.52,
+   "old_admin": 7.85,
+   "new_admin": 7.85
   }
  ]
 }
