@@ -1602,6 +1602,30 @@
    "new": 3.52,
    "old_admin": 7.85,
    "new_admin": 7.85
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "rate",
+   "id": "atco-e-float",
+   "retailer": "ATCO Energy",
+   "plan": "2-year floating",
+   "fuel": "electricity",
+   "old": 7.11,
+   "new": 4.61,
+   "old_admin": 10.95,
+   "new_admin": 10.95
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "rate",
+   "id": "atco-g-float",
+   "retailer": "ATCO Energy",
+   "plan": "2-year floating",
+   "fuel": "gas",
+   "old": 3.02,
+   "new": 3.13,
+   "old_admin": 10.95,
+   "new_admin": 10.95
   }
  ]
 }
