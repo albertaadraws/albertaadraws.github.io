@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T00:51:57-06:00",
+ "checked_at": "2026-12-16T15:59:03-06:00",
  "sources": [
   {
    "key": "aus",
@@ -40,8 +40,9 @@
    "key": "de",
    "retailer": "Direct Energy",
    "url": "https://www.directenergy.ca/en/compare-alberta-energy-rates",
-   "ok": true,
-   "plans": 4
+   "ok": false,
+   "error": "could not find DE admin fee",
+   "kept": 4
   },
   {
    "key": "enmax",
@@ -101,7 +102,9 @@
    "key": "default-ders",
    "retailer": "Direct Energy: regulated natural gas rate (Direct Energy Regulated Services)",
    "url": "https://www.directenergy.ca/en/compare-alberta-energy-rates",
-   "ok": true
+   "ok": false,
+   "error": "could not find DERS gas admin",
+   "kept": true
   },
   {
    "key": "water-epcor",
@@ -113,9 +116,7 @@
    "key": "water-yeg-waste",
    "retailer": "City of Edmonton waste utility rates",
    "url": "https://www.edmonton.ca/programs_services/garbage_waste/rates-fees",
-   "ok": false,
-   "error": "HTTP Error 502: Bad Gateway",
-   "kept": true
+   "ok": true
   },
   {
    "key": "water-calgary",
@@ -485,7 +486,7 @@
    "retailer": "City of Edmonton CEIP",
    "url": "https://www.edmonton.ca/city_government/environmental_stewardship/clean-energy-improvement-program",
    "ok": false,
-   "error": "HTTP Error 502: Bad Gateway",
+   "error": "Edmonton CEIP status word not found",
    "kept": true
   },
   {

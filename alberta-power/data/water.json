@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:52:13-06:00",
+ "updated": "2026-12-16T15:59:15-06:00",
  "edmonton": {
   "city": "edmonton",
   "provider": "EPCOR Water Services and Drainage (City of Edmonton utility)",
@@ -152,7 +152,7 @@
   "apartment_monthly": 27.08,
   "note": "A flat monthly charge, not based on water use. Recycling costs moved to producers under Extended Producer Responsibility on April 1, 2025, which is why the City says the rate is lower.",
   "source_url": "https://www.edmonton.ca/programs_services/garbage_waste/rates-fees",
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-16",
   "source_name": "City of Edmonton waste utility rates",
   "source_key": "water-yeg-waste"
  },
@@ -295,7 +295,7 @@
    "apartment_monthly": 27.08,
    "note": "A flat monthly charge, not based on water use. Recycling costs moved to producers under Extended Producer Responsibility on April 1, 2025, which is why the City says the rate is lower.",
    "source_url": "https://www.edmonton.ca/programs_services/garbage_waste/rates-fees",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "source_name": "City of Edmonton waste utility rates",
    "source_key": "water-yeg-waste"
   },
