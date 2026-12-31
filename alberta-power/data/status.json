@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T17:34:30-06:00",
+ "checked_at": "2026-12-31T14:44:48-06:00",
  "sources": [
   {
    "key": "aus",
@@ -119,7 +119,9 @@
    "key": "water-calgary",
    "retailer": "City of Calgary residential water, wastewater and stormwater",
    "url": "https://www.calgary.ca/water/water-utility/residential-water-rates-and-billing.html",
-   "ok": true
+   "ok": false,
+   "error": "could not find Calgary 2026 residential metered rates",
+   "kept": true
   },
   {
    "key": "water-tips",
@@ -132,7 +134,7 @@
    "retailer": "Solar Club authorized retailers",
    "url": "https://solarclub.ca/sign-up/",
    "ok": true,
-   "plans": 42
+   "plans": 39
   },
   {
    "key": "solar-abode-power",
@@ -198,13 +200,6 @@
    "plans": 3
   },
   {
-   "key": "solar-brighter-futures-energy",
-   "retailer": "Brighter Futures Energy solar",
-   "url": "https://www.brighterfutureenergy.com/mysecure/rates/signup/index.html",
-   "ok": true,
-   "plans": 2
-  },
-  {
    "key": "solar-camrose-energy",
    "retailer": "Camrose Energy solar",
    "url": "https://www.camroseenergy.ca/mysecure/rates/signup/index.html",
@@ -224,13 +219,6 @@
    "url": "https://www.em-pwr.com/mysecure/rates/signup/index.html",
    "ok": true,
    "plans": 3
-  },
-  {
-   "key": "solar-firefly-utilities",
-   "retailer": "Firefly Utilities solar",
-   "url": "https://www.fireflyutilities.net/mysecure/rates/signup/index.html",
-   "ok": true,
-   "plans": 2
   },
   {
    "key": "solar-foothills-energy-co-op",
@@ -351,13 +339,6 @@
    "url": "https://www.rmcenergy.org/mysecure/rates/signup/index.html",
    "ok": true,
    "plans": 3
-  },
-  {
-   "key": "solar-sandstone-energy",
-   "retailer": "Sandstone Energy solar",
-   "url": "https://www.sandstoneenergy.ca/mysecure/rates/signup/index.html",
-   "ok": true,
-   "plans": 2
   },
   {
    "key": "solar-shared-value-energy",
