@@ -1866,6 +1866,30 @@
    "new": 7.59,
    "old_admin": 9.73,
    "new_admin": 9.73
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "rate",
+   "id": "de-e-2y",
+   "retailer": "Direct Energy",
+   "plan": "2-year fixed",
+   "fuel": "electricity",
+   "old": 7.79,
+   "new": 7.59,
+   "old_admin": 12.5,
+   "new_admin": 12.5
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "rate",
+   "id": "de-e-3y",
+   "retailer": "Direct Energy",
+   "plan": "3-year fixed",
+   "fuel": "electricity",
+   "old": 9.39,
+   "new": 9.59,
+   "old_admin": 12.5,
+   "new_admin": 12.5
   }
  ]
 }

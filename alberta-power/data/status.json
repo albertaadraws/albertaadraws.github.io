@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T14:44:48-06:00",
+ "checked_at": "2027-01-01T15:05:49-06:00",
  "sources": [
   {
    "key": "aus",
@@ -113,7 +113,9 @@
    "key": "water-yeg-waste",
    "retailer": "City of Edmonton waste utility rates",
    "url": "https://www.edmonton.ca/programs_services/garbage_waste/rates-fees",
-   "ok": true
+   "ok": false,
+   "error": "HTTP Error 502: Bad Gateway",
+   "kept": true
   },
   {
    "key": "water-calgary",
@@ -464,7 +466,7 @@
    "retailer": "City of Edmonton CEIP",
    "url": "https://www.edmonton.ca/city_government/environmental_stewardship/clean-energy-improvement-program",
    "ok": false,
-   "error": "Edmonton CEIP status word not found",
+   "error": "HTTP Error 502: Bad Gateway",
    "kept": true
   },
   {
